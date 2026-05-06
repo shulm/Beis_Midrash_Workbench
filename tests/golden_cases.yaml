@@ -1,0 +1,47 @@
+{
+  "search": [
+    {
+      "name": "search_shema",
+      "query": "שמע",
+      "limit": 5,
+      "min_results": 1
+    },
+    {
+      "name": "search_shabbat",
+      "query": "שבת",
+      "limit": 5,
+      "min_results": 1
+    }
+  ],
+  "library": {
+    "expected_top_level_any": ["Halakhah"],
+    "expected_work_any": ["Shulchan Arukh, Orach Chayim", "Berakhot"]
+  },
+  "refs": [
+    {
+      "name": "shulchan_arukh_orach_chayim_1_1",
+      "ref": "Shulchan Arukh, Orach Chayim 1:1"
+    },
+    {
+      "name": "shulchan_arukh_orach_chayim_24_2",
+      "ref": "Shulchan Arukh, Orach Chayim 24:2"
+    }
+  ],
+  "links": [
+    {
+      "name": "known_linked_ref",
+      "ref": "Shulchan Arukh, Orach Chayim 1:1",
+      "min_links": 1
+    },
+    {
+      "name": "missing_ref_no_links",
+      "ref": "QA Missing Ref 999:999",
+      "min_links": 0
+    }
+  ],
+  "notes": {
+    "ref": "QA Notes Ref 1:1",
+    "title": "QA note",
+    "body": "Deterministic note body"
+  }
+}

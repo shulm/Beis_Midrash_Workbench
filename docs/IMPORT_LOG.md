@@ -1,0 +1,120 @@
+# Import Log
+
+- Imported `Shulchan Arukh, Orach Chayim` from `txt/Halakhah/Shulchan Arukh/Shulchan Arukh, Orach Chayim/Hebrew/merged.txt`: `4,171` segments.
+- Imported `Shulchan Arukh, Yoreh De'ah` from `txt/Halakhah/Shulchan Arukh/Shulchan Arukh, Yoreh De'ah/Hebrew/merged.txt`: `3,701` segments.
+- Imported `Shulchan Arukh, Even HaEzer` from `txt/Halakhah/Shulchan Arukh/Shulchan Arukh, Even HaEzer/Hebrew/merged.txt`: `1,990` segments.
+- Imported `Shulchan Arukh, Choshen Mishpat` from `txt/Halakhah/Shulchan Arukh/Shulchan Arukh, Choshen Mishpat/Hebrew/merged.txt`: `3,694` segments.
+- Imported `Mishnah Berurah` from `txt/Halakhah/Shulchan Arukh/Commentary/Mishnah Berurah/Mishnah Berurah/Hebrew/merged.txt`: `17,418` segments.
+- Imported `Biur Halacha` from `txt/Halakhah/Shulchan Arukh/Commentary/Mishnah Berurah/Biur Halacha/Hebrew/merged.txt`: `1,743` segments.
+- Imported `Magen Avraham` from `txt/Halakhah/Shulchan Arukh/Commentary/Magen Avraham/Magen Avraham/Hebrew/merged.txt`: `6,438` segments.
+- Imported `Ateret Zekenim on Shulchan Arukh, Orach Chayim` from `txt/Halakhah/Shulchan Arukh/Commentary/Ateret Zekenim/Ateret Zekenim on Shulchan Arukh, Orach Chayim/Hebrew/merged.txt`: `1,003` segments.
+- Imported `Eshel Avraham on Shulchan Arukh, Orach Chayim` from `txt/Halakhah/Shulchan Arukh/Commentary/Eshel Avraham/Eshel Avraham on Shulchan Arukh, Orach Chayim/Hebrew/merged.txt`: `479` segments.
+- Imported `Sha'arei Teshuvah on Shulchan Arukh, Orach Chayim` from `txt/Halakhah/Shulchan Arukh/Commentary/Sha'arei Teshuvah/Sha'arei Teshuvah on Shulchan Arukh, Orach Chayim/Hebrew/merged.txt`: `1,396` segments.
+- Imported `Kaf HaChayim on Shulchan Arukh, Orach Chayim` from `txt/Halakhah/Shulchan Arukh/Commentary/Kaf HaChayim/Kaf HaChayim on Shulchan Arukh, Orach Chayim/Hebrew/merged.txt`: `29,343` segments.
+- Imported `Kaf HaChayim on Shulchan Arukh, Yoreh De'ah` from `txt/Halakhah/Shulchan Arukh/Commentary/Kaf HaChayim/Kaf HaChayim on Shulchan Arukh, Yoreh De'ah/Hebrew/merged.txt`: `8,420` segments.
+- Imported `Be'er HaGolah on Shulchan Arukh, Orach Chayim` from `txt/Halakhah/Shulchan Arukh/Commentary/Be'er HaGolah/Be'er HaGolah on Shulchan Arukh, Orach Chayim/Hebrew/merged.txt`: `7,827` segments.
+- Imported `Be'er HaGolah on Shulchan Arukh, Yoreh De'ah` from `txt/Halakhah/Shulchan Arukh/Commentary/Be'er HaGolah/Be'er HaGolah on Shulchan Arukh, Yoreh De'ah/Hebrew/merged.txt`: `7,423` segments.
+- Imported `Be'er HaGolah on Shulchan Arukh, Even HaEzer` from `txt/Halakhah/Shulchan Arukh/Commentary/Be'er HaGolah/Be'er HaGolah on Shulchan Arukh, Even HaEzer/Hebrew/merged.txt`: `4,431` segments.
+- Imported `Be'er HaGolah on Shulchan Arukh, Choshen Mishpat` from `txt/Halakhah/Shulchan Arukh/Commentary/Be'er HaGolah/Be'er HaGolah on Shulchan Arukh, Choshen Mishpat/Hebrew/merged.txt`: `9,889` segments.
+- Imported `Ba'er Hetev on Shulchan Arukh, Orach Chayim` from `txt/Halakhah/Shulchan Arukh/Commentary/Ba'er Hetev/Ba'er Hetev on Shulchan Arukh, Orach Chayim/Hebrew/merged.txt`: `5,491` segments.
+- Imported `Ba'er Hetev on Shulchan Arukh, Yoreh De'ah` from `txt/Halakhah/Shulchan Arukh/Commentary/Ba'er Hetev/Ba'er Hetev on Shulchan Arukh, Yoreh De'ah/Hebrew/merged.txt`: `4,734` segments.
+- Imported `Ba'er Hetev on Shulchan Arukh, Even HaEzer` from `txt/Halakhah/Shulchan Arukh/Commentary/Ba'er Hetev/Ba'er Hetev on Shulchan Arukh, Even HaEzer/Hebrew/merged.txt`: `2,237` segments.
+- Imported `Ba'er Hetev on Shulchan Arukh, Choshen Mishpat` from `txt/Halakhah/Shulchan Arukh/Commentary/Ba'er Hetev/Ba'er Hetev on Shulchan Arukh, Choshen Mishpat/Hebrew/merged.txt`: `6,283` segments.
+- Imported `Turei Zahav on Shulchan Arukh, Orach Chayim` from `txt/Halakhah/Shulchan Arukh/Commentary/Turei Zahav/Turei Zahav on Shulchan Arukh, Orach Chayim/Hebrew/merged.txt`: `3,195` segments.
+- Imported `Turei Zahav on Shulchan Arukh, Yoreh De'ah` from `txt/Halakhah/Shulchan Arukh/Commentary/Turei Zahav/Turei Zahav on Shulchan Arukh, Yoreh De'ah/Hebrew/merged.txt`: `3,421` segments.
+- Imported `Turei Zahav on Shulchan Arukh, Even HaEzer` from `txt/Halakhah/Shulchan Arukh/Commentary/Turei Zahav/Turei Zahav on Shulchan Arukh, Even HaEzer/Hebrew/merged.txt`: `1,396` segments.
+- Imported `Turei Zahav on Shulchan Arukh, Choshen Mishpat` from `txt/Halakhah/Shulchan Arukh/Commentary/Turei Zahav/Turei Zahav on Shulchan Arukh, Choshen Mishpat/Hebrew/merged.txt`: `1,581` segments.
+- Imported `Beur HaGra on Shulchan Arukh, Orach Chayim` from `txt/Halakhah/Shulchan Arukh/Commentary/Beur HaGra/Beur HaGra on Shulchan Arukh, Orach Chayim/Hebrew/merged.txt`: `3,385` segments.
+- Imported `Beur HaGra on Shulchan Arukh, Yoreh De'ah` from `txt/Halakhah/Shulchan Arukh/Commentary/Beur HaGra/Beur HaGra on Shulchan Arukh, Yoreh De'ah/Hebrew/merged.txt`: `7,500` segments.
+- Imported `Beur HaGra on Shulchan Arukh, Even HaEzer` from `txt/Halakhah/Shulchan Arukh/Commentary/Beur HaGra/Beur HaGra on Shulchan Arukh, Even HaEzer/Hebrew/merged.txt`: `4,321` segments.
+- Imported `Beur HaGra on Shulchan Arukh, Choshen Mishpat` from `txt/Halakhah/Shulchan Arukh/Commentary/Beur HaGra/Beur HaGra on Shulchan Arukh, Choshen Mishpat/Hebrew/merged.txt`: `9,035` segments.
+- Imported `Siftei Kohen on Shulchan Arukh, Yoreh De'ah` from `txt/Halakhah/Shulchan Arukh/Commentary/Siftei Kohen/Siftei Kohen on Shulchan Arukh, Yoreh De'ah/Hebrew/merged.txt`: `6,596` segments.
+- Imported `Siftei Kohen on Shulchan Arukh, Choshen Mishpat` from `txt/Halakhah/Shulchan Arukh/Commentary/Siftei Kohen/Siftei Kohen on Shulchan Arukh, Choshen Mishpat/Hebrew/merged.txt`: `4,992` segments.
+- Imported `Beit Shmuel` from `txt/Halakhah/Shulchan Arukh/Commentary/Beit Shmuel/Beit Shmuel/Hebrew/merged.txt`: `3,322` segments.
+- Imported `Chelkat Mechokek` from `txt/Halakhah/Shulchan Arukh/Commentary/Chelkat Mechokek/Chelkat Mechokek/Hebrew/merged.txt`: `2,122` segments.
+- Imported `Pitchei Teshuva on Shulchan Arukh, Yoreh De'ah` from `txt/Halakhah/Shulchan Arukh/Commentary/Pitchei Teshuvah/Pitchei Teshuva on Shulchan Arukh, Yoreh De'ah/Hebrew/merged.txt`: `2,539` segments.
+- Imported `Pitchei Teshuva on Shulchan Arukh, Even HaEzer` from `txt/Halakhah/Shulchan Arukh/Commentary/Pitchei Teshuvah/Pitchei Teshuva on Shulchan Arukh, Even HaEzer/Hebrew/merged.txt`: `2,035` segments.
+- Imported `Pitchei Teshuva on Shulchan Arukh, Choshen Mishpat` from `txt/Halakhah/Shulchan Arukh/Commentary/Pitchei Teshuvah/Pitchei Teshuva on Shulchan Arukh, Choshen Mishpat/Hebrew/merged.txt`: `1,932` segments.
+- Imported `Me'irat Einayim on Shulchan Arukh, Choshen Mishpat` from `txt/Halakhah/Shulchan Arukh/Commentary/Me'irat Einayim/Me'irat Einayim on Shulchan Arukh, Choshen Mishpat/Hebrew/merged.txt`: `8,594` segments.
+- Imported `Ketzot HaChoshen on Shulchan Arukh, Choshen Mishpat` from `txt/Halakhah/Shulchan Arukh/Commentary/Ketzot HaChoshen/Ketzot HaChoshen on Shulchan Arukh, Choshen Mishpat/Hebrew/merged.txt`: `1,599` segments.
+- Imported `Arukh HaShulchan` from `txt/Halakhah/Arukh HaShulchan/Hebrew/merged.txt`: `25,213` segments.
+- Imported `Tur` from `txt/Halakhah/Tur/Tur/Hebrew/merged.txt`: `6,008` segments.
+- Imported `Bach` from `txt/Halakhah/Tur/Commentary/Bach/Hebrew/merged.txt`: `12,550` segments.
+- Imported `Beit Yosef` from `txt/Halakhah/Tur/Commentary/Beit Yosef/Hebrew/merged.txt`: `18,415` segments.
+- Imported `Darkhei Moshe` from `txt/Halakhah/Tur/Commentary/Darkhei Moshe/Hebrew/merged.txt`: `5,975` segments.
+- Imported `Drisha` from `txt/Halakhah/Tur/Commentary/Drisha/Hebrew/merged.txt`: `4,081` segments.
+- Imported `Prisha` from `txt/Halakhah/Tur/Commentary/Prisha/Hebrew/merged.txt`: `17,279` segments.
+- Imported `Berakhot` from `txt/Talmud/Bavli/Seder Zeraim/Berakhot/Hebrew/merged.txt`: `2,749` segments.
+- Imported `Rashi on Berakhot` from `txt/Talmud/Bavli/Rishonim on Talmud/Rashi/Seder Zeraim/Rashi on Berakhot/Hebrew/merged.txt`: `1,695` segments.
+- Imported `Tosafot on Berakhot` from `txt/Talmud/Bavli/Rishonim on Talmud/Tosafot/Seder Zeraim/Tosafot on Berakhot/Hebrew/merged.txt`: `449` segments.
+
+- Imported works: `47`
+- Imported segments: `290,090`
+- Commentary anchors resolved/fallback: `172,767`
+- Commentary anchors unresolved: `24,127`
+- Structural links from commentary anchors: `172,767`
+- Database: `F:\PostDoc\SefariaWorkbench\data\workbench.sqlite`
+
+## Anchor Counts By Work / Commentator / Status
+
+- `Tur` / `Beit_Yosef` / `resolved`: `18,016`
+- `Tur` / `Prisha` / `resolved`: `13,494`
+- `Tur` / `Bach` / `resolved`: `12,021`
+- `Shulchan Arukh, Choshen Mishpat` / `Be'er HaGolah` / `resolved`: `9,889`
+- `Shulchan Arukh, Choshen Mishpat` / `Beur HaGra` / `resolved`: `9,021`
+- `Shulchan Arukh, Choshen Mishpat` / `Me'irat Einayim` / `resolved`: `8,594`
+- `Shulchan Arukh, Yoreh De'ah` / `Be'er HaGolah` / `resolved`: `7,887`
+- `Shulchan Arukh, Orach Chayim` / `Be'er HaGolah` / `resolved`: `7,827`
+- `Shulchan Arukh, Yoreh De'ah` / `Beur HaGra` / `resolved`: `7,500`
+- `Shulchan Arukh, Yoreh De'ah` / `Siftei Kohen` / `resolved`: `6,598`
+- `Shulchan Arukh, Orach Chayim` / `Magen Avraham` / `resolved`: `6,425`
+- `Shulchan Arukh, Choshen Mishpat` / `Ba'er Hetev` / `resolved`: `6,251`
+- `Shulchan Arukh, Orach Chayim` / `Ba'er Hetev` / `resolved`: `5,485`
+- `Shulchan Arukh, Choshen Mishpat` / `Siftei Kohen` / `resolved`: `4,990`
+- `Shulchan Arukh, Yoreh De'ah` / `Ba'er Hetev` / `resolved`: `4,719`
+- `Shulchan Arukh, Even HaEzer` / `Be'er HaGolah` / `resolved`: `4,429`
+- `Shulchan Arukh, Even HaEzer` / `Beur HaGra` / `resolved`: `4,269`
+- `Shulchan Arukh, Choshen Mishpat` / `Urim VeTumim, Urim` / `unresolved`: `4,086`
+- `Shulchan Arukh, Choshen Mishpat` / `Netivot HaMishpat, Hidushim` / `unresolved`: `4,068`
+- `Shulchan Arukh, Yoreh De'ah` / `Turei Zahav` / `resolved`: `3,425`
+- `Shulchan Arukh, Even HaEzer` / `Beit Shmuel` / `resolved`: `3,273`
+- `Shulchan Arukh, Orach Chayim` / `Turei Zahav` / `resolved`: `3,197`
+- `Tur` / `Drisha` / `resolved`: `2,801`
+- `Shulchan Arukh, Yoreh De'ah` / `Pithei Teshuva` / `resolved`: `2,536`
+- `Tur` / `Mystery` / `unresolved`: `2,489`
+- `Tur` / `Beit_Yosef` / `unresolved`: `2,442`
+- `Shulchan Arukh, Even HaEzer` / `Ba'er Hetev` / `resolved`: `2,237`
+- `Shulchan Arukh, Choshen Mishpat` / `Netivot HaMishpat, Beurim` / `unresolved`: `2,131`
+- `Shulchan Arukh, Even HaEzer` / `Chelkat Mechokek` / `resolved`: `2,106`
+- `Berakhot` / `Tosafot` / `daf_fallback`: `2,018`
+- `Shulchan Arukh, Even HaEzer` / `Pithei Teshuva` / `resolved`: `1,956`
+- `Shulchan Arukh, Choshen Mishpat` / `Pithei Teshuva` / `resolved`: `1,923`
+- `Tur` / `Bach` / `unresolved`: `1,764`
+- `Berakhot` / `Rashi` / `resolved`: `1,695`
+- `Tur` / `Darchei Moshe` / `resolved`: `1,651`
+- `Shulchan Arukh, Choshen Mishpat` / `Urim VeTumim, Tumim` / `unresolved`: `1,626`
+- `Shulchan Arukh, Yoreh De'ah` / `Kereti` / `unresolved`: `1,597`
+- `Shulchan Arukh, Choshen Mishpat` / `Ketzot HaChoshen` / `resolved`: `1,583`
+- `Shulchan Arukh, Even HaEzer` / `Turei Zahav` / `resolved`: `1,355`
+- `Berakhot` / `Rashi` / `daf_fallback`: `1,054`
+- `Shulchan Arukh, Orach Chayim` / `Ateret Zekenim` / `resolved`: `1,003`
+- `Shulchan Arukh, Orach Chayim` / `Chok Yaakov` / `unresolved`: `916`
+- `Tur` / `Hagahot` / `unresolved`: `913`
+- `Shulchan Arukh, Yoreh De'ah` / `Peleti` / `unresolved`: `637`
+- `Shulchan Arukh, Orach Chayim` / `Sha'arei Teshuvah` / `unresolved`: `624`
+- `Shulchan Arukh, Orach Chayim` / `Sha'arei Teshuvah` / `resolved`: `611`
+- `Shulchan Arukh, Orach Chayim` / `Eshel Avraham` / `resolved`: `479`
+- `Berakhot` / `Tosafot` / `resolved`: `449`
+- `Shulchan Arukh, Yoreh De'ah` / `Torat HaShlamim` / `unresolved`: `282`
+- `Tur` / `Prisha` / `unresolved`: `282`
+- `Shulchan Arukh, Yoreh De'ah` / `Chiddushei Hilkhot Niddah` / `unresolved`: `122`
+- `Tur` / `Drisha` / `unresolved`: `57`
+- `Tur` / `Darchei Moshe` / `unresolved`: `33`
+- `Shulchan Arukh, Yoreh De'ah` / `Nekudot HaKesef` / `unresolved`: `31`
+- `Shulchan Arukh, Even HaEzer` / `Turei Zahav` / `unresolved`: `11`
+- `Shulchan Arukh, Even HaEzer` / `Chelkat Mechokek` / `unresolved`: `5`
+- `Shulchan Arukh, Even HaEzer` / `Beit Shmuel` / `unresolved`: `4`
+- `Shulchan Arukh, Choshen Mishpat` / `Pithei Teshuva` / `unresolved`: `2`
+- `Shulchan Arukh, Choshen Mishpat` / `Ba'er Hetev` / `unresolved`: `2`
+- `Shulchan Arukh, Choshen Mishpat` / `Ketzot HaChoshen` / `unresolved`: `2`
+- `Shulchan Arukh, Even HaEzer` / `Beur HaGra` / `unresolved`: `1`
